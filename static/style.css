@@ -1,0 +1,114 @@
+/* --- Classic Professional Theme --- */
+:root {
+    --classic-dark: #2c3e50;      /* Deep Slate */
+    --classic-gold: #c0a080;      /* Muted Gold */
+    --classic-light: #f4f7f6;     /* Off-white background */
+    --classic-border: #d1d1d1;    /* Soft grey border */
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--classic-light);
+    font-family: 'Times New Roman', Times, serif; /* Classic Serif for a formal feel */
+    color: var(--classic-dark);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Main Form Container --- */
+.form {
+    background-color: var(--white);
+    max-width: 700px;
+    width: 100%;
+    padding: 50px;
+    border: 1px solid var(--classic-border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--classic-dark); /* Classic thick top border */
+}
+
+/* --- Typography --- */
+p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--classic-dark);
+    border-bottom: 1px solid var(--classic-gold);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+label {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* --- Input Fields (Numbers & Text) --- */
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 1px solid var(--classic-border);
+    background-color: #fafafa;
+    font-family: Arial, sans-serif; /* Clean sans-serif for inputs */
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border: 1px solid var(--classic-dark);
+    background-color: #fff;
+}
+
+/* --- Section Containers (Gender, Occupation, BMI, etc.) --- */
+.gender, .occupation, .bmi, .Sleep_Disorder {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    background-color: #fcfcfc;
+}
+
+/* --- Radio Button Styling --- */
+input[type="radio"] {
+    margin-right: 5px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    accent-color: var(--classic-dark); /* Professional color for the radio circle */
+}
+
+/* --- Button Styling --- */
+button {
+    width: 100%;
+    background-color: var(--classic-dark);
+    color: var(--white);
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: var(--classic-gold);
+    color: var(--classic-dark);
+}
+
+/* --- Special Handling for Occupation List --- */
+.occupation br {
+    margin-bottom: 10px;
+}
+
+/* --- Grid logic for Radio groups to keep them tidy --- */
+.gender label, .bmi label, .Sleep_Disorder label {
+    margin-right: 30px;
+}
